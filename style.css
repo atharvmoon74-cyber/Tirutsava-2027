@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=IM+Fell+English+SC&display=swap');
+:root{--red:#df1026;--deep:#820714;--gold:#ffd12d;--paper:#f4dfb0;--ink:#260d07}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:#a70c1c;color:var(--paper);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+button,a{ -webkit-tap-highlight-color:transparent}
+.site-header{height:96px;position:sticky;top:0;z-index:20;background:#f0d19a;border-bottom:4px solid #351008;box-shadow:0 4px 12px #280509;overflow:hidden}
+.nav-image{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block}
+.image-nav{position:absolute;inset:0;display:block;pointer-events:none}
+.nav-hit{position:absolute;top:19%;height:61%;display:block;margin:0;padding:0;border:0;border-radius:11px;background:transparent;cursor:pointer;pointer-events:auto;transition:background .16s,filter .16s,transform .16s}
+.nav-hit:hover{background:rgba(255,208,35,.24);mix-blend-mode:multiply}
+.nav-hit.active{background:rgba(255,199,20,.88);mix-blend-mode:multiply;box-shadow:inset 0 0 0 1.5px rgba(40,16,9,.75)}
+.nav-hit:active{transform:scale(.975)}
+.nav-hit:focus-visible{outline:4px solid #fff0a0;outline-offset:2px}
+.image-nav .nav-hit:nth-child(1){left:28.9%;width:9.550000000000004%;}
+.image-nav .nav-hit:nth-child(2){left:39.55%;width:10.350000000000001%;}
+.image-nav .nav-hit:nth-child(3){left:50.9%;width:11.649999999999999%;}
+.image-nav .nav-hit:nth-child(4){left:63.65%;width:10.199999999999996%;}
+.image-nav .nav-hit:nth-child(5){left:74.85%;width:11.350000000000009%;}
+.image-nav .nav-hit:nth-child(6){left:87.25%;width:11.299999999999997%;}
+
+
+.nav-hit.register-link{margin:0}
+.hero{height:350px;position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(213,7,28,.40),rgba(124,2,17,.50)),url("assets/red_pirate_map_crimson_8k_upscaled.jpg") center/cover;border-bottom:8px ridge #640914}
+.hero-frame{position:absolute;inset:13px 2%;border:2px solid rgba(46,5,10,.9);outline:1px solid rgba(255,206,94,.45);outline-offset:-10px;display:flex;align-items:center;flex-direction:column;padding:0 18px 20px}
+.adventure-banner{width:min(880px,75vw);height:185px;object-fit:contain;display:block;position:relative;z-index:2;filter:drop-shadow(0 4px 3px rgba(40,0,0,.4))}
+.compass-decoration{position:absolute;left:2.5%;top:20px;width:140px;height:140px;opacity:.34;mix-blend-mode:screen}
+.compass-decoration img{width:100%;height:100%;object-fit:contain;border-radius:50%;filter:grayscale(1) brightness(1.8)}
+.skull-decoration{position:absolute;right:4%;top:42px;color:#ffb7a8;opacity:.5;font-size:86px;text-shadow:0 2px 0 #6f0712}
+.category-panel{width:min(1220px,91%);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(7px,1.1vw,16px);margin-top:0;position:relative;z-index:4}
+.category-button{min-height:56px;border:3px solid #281009;border-radius:12px;background:linear-gradient(#fff0c8,#e6c78b);color:#291109;font-family:"IM Fell English SC",Georgia,serif;font-weight:900;font-size:clamp(11px,1.2vw,18px);box-shadow:0 5px 0 #5a1b0b,0 7px 10px #50060b;cursor:pointer;transition:transform .14s,background .14s,box-shadow .14s}
+.category-button:hover{transform:translateY(-2px);background:linear-gradient(#fff5d8,#f4d89a)}
+.category-button.selected{background:linear-gradient(#ffe64d,#ffc600);border:3px solid #281009;box-shadow:inset 0 0 0 2px #fff0a1,0 5px 0 #4b1608,0 7px 10px #50060b;text-decoration:none;border-bottom:3px solid #281009}
+.category-button:focus-visible,.poster-card:focus-visible{outline:4px solid #ffe36a;outline-offset:4px}
+.events-section{position:relative;padding:10px clamp(18px,3vw,46px) 18px;background:linear-gradient(135deg,rgba(184,4,23,.38),rgba(112,0,15,.48)),url("assets/red_pirate_map_crimson_8k_upscaled.jpg") center/cover}
+.wanted-heading{height:78px;max-width:1450px;margin:0 auto 4px;display:flex;align-items:center;position:relative;padding-left:112px}
+.corner-ticket{position:absolute;width:132px;height:150px;object-fit:contain;left:-8px;top:-5px;z-index:3;transform:rotate(-7deg);filter:drop-shadow(0 4px 4px rgba(0,0,0,.4))}
+.wanted-title{width:min(440px,38%);height:66px;object-fit:contain;object-position:left center;z-index:2}
+.heading-rule{height:3px;flex:1;background:#250609;margin:14px 0 0 12px;box-shadow:0 1px 0 rgba(255,210,80,.45);position:relative}
+.heading-rule:after{content:"◆";position:absolute;right:-2px;top:-11px;color:#2a0809;font-size:17px}
+.poster-grid{max-width:1380px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 22px;align-items:start}
+.poster-card{position:relative;display:block;width:100%;padding:0;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 7px 5px rgba(0,0,0,.42));transition:transform .18s,filter .18s}
+.poster-card>img{width:100%;height:auto;display:block;object-fit:contain;image-rendering:auto;backface-visibility:hidden;transform:translateZ(0)}
+.poster-card:hover{transform:translateY(-5px) scale(1.015);filter:drop-shadow(0 12px 8px rgba(0,0,0,.5)) brightness(1.06)}
+.poster-card[hidden]{display:none}
+.template-event-name{display:none}
+.empty-state{text-align:center;padding:28px;font-size:20px}
+.crew-section{min-height:235px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;position:relative;background:linear-gradient(135deg,rgba(161,3,22,.40),rgba(93,0,13,.50)),url("assets/red_pirate_map_crimson_8k_upscaled.jpg") center/cover}
+.crew-section img{position:relative;width:min(760px,78vw);height:auto;max-height:250px;object-fit:contain;object-position:bottom;display:block}
+.below-nav{position:relative;padding:42px 20px 38px;text-align:center;background:linear-gradient(135deg,#f7e6bd,#e8c98d);color:#35140a;border-top:5px double #4a160c;border-bottom:5px double #4a160c;overflow:hidden}
+.below-nav:before,.below-nav:after{content:"";position:absolute;top:12px;bottom:12px;width:18px;border-top:2px solid #9b6b2c;border-bottom:2px solid #9b6b2c;opacity:.8}
+.below-nav:before{left:14px;border-left:2px solid #9b6b2c}.below-nav:after{right:14px;border-right:2px solid #9b6b2c}
+.coming-stamp{display:inline-block;padding:6px 18px;margin-bottom:9px;background:#6b1016;color:#ffe6a6;border:2px solid #d6a844;outline:1px solid #6b1016;outline-offset:3px;font-family:"IM Fell English SC",Georgia,serif;font-size:12px;letter-spacing:2px;box-shadow:0 3px 8px #5b220b}
+.coming-soon h2{font-size:30px;text-shadow:1px 2px 0 #d2ad69}
+.coming-soon p{font-size:16px;max-width:600px;margin:0 auto 16px;color:#60381d}
+.coming-action{position:relative;z-index:1;padding:10px 20px;border:2px solid #301007;border-radius:6px;background:linear-gradient(#ffe8a6,#d7a94d);color:#321308;font-family:"IM Fell English SC",Georgia,serif;font-weight:bold;letter-spacing:1px;box-shadow:0 4px 0 #5d210b;cursor:pointer;transition:.15s}
+.coming-action:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.below-nav:nth-of-type(even){background:#e8c98d}
+.below-nav h2{font-family:"IM Fell English SC",Georgia,serif;margin:0 0 8px;font-size:26px}
+.below-nav p{margin:0;color:#55301a}
+.site-footer{min-height:58px;background:#f0d6a1;color:#35140a;display:flex;justify-content:center;align-items:center;gap:24px;padding:12px 20px;font-family:"IM Fell English SC",Georgia,serif;font-weight:bold;font-size:13px}
+.site-footer a{color:#57100e;margin-left:auto}
+.event-dialog,.register-dialog{width:min(760px,92vw);max-height:90vh;border:0;background:transparent;padding:0;overflow:visible}
+.event-dialog::backdrop,.register-dialog::backdrop{background:rgba(12,2,4,.84);backdrop-filter:blur(4px)}
+.scroll-frame{max-height:74vh;overflow:auto;padding:25px;background:linear-gradient(90deg,#203c28 0 8%,#e7ce91 8% 92%,#203c28 92%);border:8px ridge #9b6b2c;box-shadow:0 18px 55px #000}
+.parchment{background:#f3dfaa;color:#2d1409;border:2px solid #946027;padding:clamp(20px,4vw,44px);min-height:260px}
+.small-label{text-align:center;letter-spacing:3px;font-size:12px;color:#70431e}
+.parchment h2,.register-form h2{text-align:center;font-family:"IM Fell English SC",Georgia,serif;color:#681019;font-size:clamp(28px,5vw,46px);margin:12px 0}
+.event-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:20px 0}
+.event-meta span{background:#4c2111;color:#ffe9b5;padding:8px 12px}
+.parchment p{line-height:1.7;font-size:17px}
+.event-note{font-style:italic;color:#75512a}
+.dialog-close{position:absolute;right:0;top:-46px;width:38px;height:38px;border-radius:50%;border:2px solid #321009;background:#f3d69b;font-size:27px;cursor:pointer}
+.back-events,.submit-registration{display:block;margin:14px auto 0;background:#ffd027;border:2px solid #321009;padding:12px 24px;font-weight:bold;cursor:pointer;box-shadow:0 4px 0 #612b0a}
+.register-form{position:relative;isolation:isolate;background:radial-gradient(circle at 50% 0%,#fff1c9,#f3dfaa 58%,#e6c98f);color:#2d1409;border:9px double #75431c;outline:2px solid #d7a83e;outline-offset:5px;padding:30px clamp(20px,5vw,46px);box-shadow:inset 0 0 0 3px rgba(143,91,34,.22),0 16px 45px rgba(0,0,0,.5)}
+.register-form:before{content:"";position:absolute;inset:10px;z-index:-1;border:1px solid rgba(116,66,22,.45);pointer-events:none}
+.register-form:after{content:"";position:absolute;right:8px;bottom:6px;width:110px;height:90px;background:url("assets/treasure_chest.jpg") center/contain no-repeat;opacity:.10;z-index:-1;pointer-events:none}
+.registration-crest{width:58px;height:58px;margin:0 auto 8px;border:3px double #a7792b;border-radius:50%;padding:4px;background:#2b0d08;box-shadow:0 3px 9px #9b6b2c}
+.registration-crest img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+.registration-subtitle{text-align:center;margin:-5px 0 18px;color:#795326;font-style:italic;letter-spacing:.5px}
+.register-form .small-label{font-family:"IM Fell English SC",Georgia,serif;color:#8a5a20}
+.register-form h2{padding-bottom:12px;border-bottom:1px solid #ad8247;text-shadow:1px 1px 0 #fff3d1}
+.register-form label{position:relative;z-index:1}
+.register-form input,.register-form select{border:2px solid #956b36;border-radius:4px;box-shadow:inset 0 2px 4px rgba(72,35,9,.12)}
+.register-form input:focus,.register-form select:focus{outline:3px solid rgba(220,164,45,.45);border-color:#5d2b12}
+.submit-registration{border:2px solid #321009;border-radius:5px;background:linear-gradient(#ffe45e,#d9a51c);color:#2c1007;font-family:"IM Fell English SC",Georgia,serif;letter-spacing:1px;padding:13px 28px;box-shadow:0 5px 0 #612b0a,0 8px 14px rgba(0,0,0,.25)}
+.submit-registration:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.register-form label{display:block;font-weight:bold;margin:14px 0}
+.register-form input,.register-form select{display:block;width:100%;margin-top:6px;padding:12px;border:2px solid #8c6330;background:#fff8e7;font:inherit}
+.form-note{text-align:center;font-size:12px;color:#795b3a}
+.toast{position:fixed;z-index:30;left:50%;bottom:20px;transform:translate(-50%,18px);opacity:0;pointer-events:none;background:#210b09;color:#ffe5a4;border:1px solid #d7a83e;padding:12px 18px;border-radius:7px;transition:.2s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1050px){.site-header{height:82px}.image-nav{inset:0}.nav-hit{margin:0}.hero{height:320px}.adventure-banner{height:165px}.category-button{min-height:50px}.poster-grid{gap:16px}.wanted-heading{padding-left:95px}.corner-ticket{width:112px;height:130px}}
+@media(max-width:760px){.site-header{height:62px}.image-nav{inset:0}.nav-hit{margin:0;border-radius:7px}.hero{height:260px}.hero-frame{inset:10px 2%}.adventure-banner{width:100%;height:125px}.category-panel{width:100%;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:3px}.category-button{min-height:40px;font-size:12px;border-radius:8px}.compass-decoration{width:72px;height:72px;left:1%;top:8px}.skull-decoration{font-size:48px;right:3%;top:15px}.events-section{padding:9px 12px 15px}.wanted-heading{height:62px;padding-left:74px}.wanted-title{max-width:66%;height:48px}.corner-ticket{width:86px;height:105px;left:-6px;top:-3px}.heading-rule{margin-left:5px}.poster-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}.template-event-name{font-size:12px}.crew-section{min-height:175px}.crew-section img{width:96vw;max-height:185px}.site-footer{gap:10px;flex-wrap:wrap;font-size:11px}.site-footer a{margin-left:0}}
+@media(max-width:480px){.hero{height:250px}.hero-frame{padding-inline:7px}.adventure-banner{height:110px}.category-panel{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.category-button{font-size:10px;min-height:36px;padding:4px 2px}.wanted-heading{height:54px;padding-left:62px}.wanted-title{height:42px;max-width:70%}.corner-ticket{width:72px;height:88px}.poster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}.crew-section{min-height:140px}.crew-section img{max-height:150px}.below-nav{padding:25px 15px}}
+\n.category-button::after,.category-button::before{content:none!important;display:none!important}\n
+@media(max-width:760px){
+ .nav-hit.active{box-shadow:inset 0 0 0 1.5px rgba(40,16,9,.85)}
+ .register-form{padding:22px 18px}
+ .registration-crest{width:48px;height:48px}
+ .coming-soon h2{font-size:24px}
+}
+
+/* High-density rendering: artwork remains at native source quality and scales cleanly. */
+img{max-width:100%;height:auto;image-rendering:auto}
+.poster-card>img,.nav-image,.adventure-banner{backface-visibility:hidden;transform:translateZ(0)}
+@media(min-width:1600px){
+ .poster-grid{max-width:1680px;gap:28px}
+ .hero{height:clamp(350px,24vw,520px)}
+ .adventure-banner{width:min(1120px,76vw);height:clamp(185px,14vw,290px)}
+ .category-button{min-height:64px;font-size:clamp(18px,1.05vw,24px)}
+}
