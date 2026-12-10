@@ -7,7 +7,6 @@ button,a{ -webkit-tap-highlight-color:transparent}
 .site-header{height:96px;position:sticky;top:0;z-index:20;background:#f0d19a;border-bottom:4px solid #351008;box-shadow:0 4px 12px #280509;overflow:hidden}
 .nav-image{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block}
 .image-nav{position:absolute;inset:0;display:block;pointer-events:none}
-.image-nav::after{content:"";position:absolute;left:50%;top:10%;width:37%;height:80%;background:linear-gradient(180deg,#f5dba9 0%,#efd09a 48%,#e9c487 100%);pointer-events:none;}
 .nav-hit{position:absolute;top:19%;height:61%;display:block;margin:0;padding:0;border:0;border-radius:11px;background:transparent;cursor:pointer;pointer-events:auto;transition:background .16s,filter .16s,transform .16s}
 .nav-hit:hover{background:rgba(255,208,35,.24);mix-blend-mode:multiply}
 .nav-hit.active{background:rgba(255,199,20,.88);mix-blend-mode:multiply;box-shadow:inset 0 0 0 1.5px rgba(40,16,9,.75)}
@@ -15,7 +14,10 @@ button,a{ -webkit-tap-highlight-color:transparent}
 .nav-hit:focus-visible{outline:4px solid #fff0a0;outline-offset:2px}
 .image-nav .nav-hit:nth-child(1){left:28.9%;width:9.550000000000004%;}
 .image-nav .nav-hit:nth-child(2){left:39.55%;width:10.350000000000001%;}
-.image-nav .nav-hit:nth-child(3){left:87.25%;width:11.299999999999997%;}
+.image-nav .nav-hit:nth-child(3){left:50.9%;width:11.649999999999999%;}
+.image-nav .nav-hit:nth-child(4){left:63.65%;width:10.199999999999996%;}
+.image-nav .nav-hit:nth-child(5){left:74.85%;width:11.350000000000009%;}
+.image-nav .nav-hit:nth-child(6){left:87.25%;width:11.299999999999997%;}
 
 
 .nav-hit.register-link{margin:0}
